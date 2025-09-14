@@ -1,0 +1,22 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import "tailwindcss";
+
+*{
+     font-family: "Outfit", sans-serif;
+
+}
+
+@theme{
+    --color-primary: #5044E5;
+}
+
+/* propert for signup page open when click on subscribe  */
+.reset-tw, .reset-tw *{
+  all: revert !important
+}
+
+.cl-drawerRoot{
+  z-index: 10;
+}
